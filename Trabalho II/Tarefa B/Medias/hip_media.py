@@ -3,7 +3,7 @@ from scipy import stats
 
 def media_padrao_Z(amostra, h0, alfa, media_amostral, desvio_populacional, orientacao):
     """Utiliza-se a distribuição Z quando o desvio populacional é conhecido."""
-
+    
     estatistica_de_teste = (media_amostral - h0) / (desvio_populacional/ math.sqrt(amostra))
 
     if orientacao == "bilateral":
