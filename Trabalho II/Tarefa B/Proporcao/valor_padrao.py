@@ -2,9 +2,18 @@ from scipy import stats
 import math
 
 def prop_valor_padrao(n, x, alfa, h0, orientacao):
-    """n = amostra
-    x = sucessos
-    alfa = 0.05"""
+    """
+    PARÂMETROS:
+    n = amostra
+    x: sucessos
+    alfa: 0.05
+    h0: hipótese nula
+    orientação: "bilateral", "direita", "esquerda"
+
+    RETORNOS:
+    Retorna um dict, porém deixei um print para facilitar.
+    """
+
     p_chapeu = x / n
 
     #Checagem das restrições:
@@ -51,4 +60,4 @@ def prop_valor_padrao(n, x, alfa, h0, orientacao):
         "rejeitar": rejeitar,
     }
 
-prop_valor_padrao(200, 70, 0.05, 0.30, "direita")
+# prop_valor_padrao(200, 70, 0.05, 0.30, "direita")

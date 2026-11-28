@@ -1,6 +1,6 @@
 import math
 from scipy import stats
-
+from matplotlib import pyplot as plt
 def media_padrao_Z(amostra, h0, alfa, media_amostral, desvio_populacional, orientacao):
     """Utiliza-se a distribuição Z quando o desvio populacional é conhecido."""
     
@@ -74,7 +74,8 @@ def media_padrao_T(amostra, h0, alfa, media_amostral, desvio_amostral, orientaca
     print(f"H0: u = {h0}")
     print(f"H1: u {h1} {h0}") #Gambiara para decidir o símbolo
     print(f"Rejeitar: {rejeitar}")
-
+    plt.plot(t_critico)
+    plt.show()
     return {
         "h0": f"u = {h0}",
         "h1": f"u {h1} {h0}",
