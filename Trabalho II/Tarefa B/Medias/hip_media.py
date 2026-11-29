@@ -40,8 +40,7 @@ def media_padrao_Z(amostra, h0, alfa, media_amostral, desvio_populacional, orien
         "rejeitar": rejeitar,
     }
 
-
-media_padrao_Z(25, 200, 0.05, 195, 10, "esquerda")
+#media_padrao_Z(25, 200, 0.05, 195, 10, "esquerda")
 
 def media_padrao_T(amostra, h0, alfa, media_amostral, desvio_amostral, orientacao):
     """Utiliza-se a distribuição T quando o desvio populacional não é conhecido."""
@@ -74,8 +73,7 @@ def media_padrao_T(amostra, h0, alfa, media_amostral, desvio_amostral, orientaca
     print(f"H0: u = {h0}")
     print(f"H1: u {h1} {h0}") #Gambiara para decidir o símbolo
     print(f"Rejeitar: {rejeitar}")
-    plt.plot(t_critico)
-    plt.show()
+
     return {
         "h0": f"u = {h0}",
         "h1": f"u {h1} {h0}",
@@ -84,4 +82,4 @@ def media_padrao_T(amostra, h0, alfa, media_amostral, desvio_amostral, orientaca
         "rejeitar": rejeitar,
     }
 
-media_padrao_T(16, 50, 0.05, 53, 6, "direita")
+#media_padrao_T(16, 50, 0.05, 53, 6, "direita")

@@ -1,12 +1,6 @@
 import math
 from scipy import stats
 
-# n = Amostra
-# σ = Desvio padrão populacional, raiz quadrada da variância populacional
-# X̄ = Média amostral (Média amostral para calcular a média populacional)
-#FÓRMULA: X̄ +- Za/2 * ( σ / √n )
-
-
 def func_VarianciaConhecida(amostra, confianca, media_amostral, variancia_populacional):
     """
     PARÂMETROS:

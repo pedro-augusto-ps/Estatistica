@@ -1,10 +1,6 @@
 import math
 from scipy import stats
 
-#P^ = Proporção amostral
-#P = Proporção populacional
-#FÓRMULA: media_amostral +- Zc * sqrt.((P^(1 - P^) / n))
-
 def func_ProporcaoPopulacional(amostra, confianca, interesse, N):
     """
     PARÂMETROS:
