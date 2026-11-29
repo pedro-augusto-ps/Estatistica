@@ -31,7 +31,7 @@ Repositório para os conteúdos de probabilidade e estatística, dividido em **d
 ```
 Estatística/
 ├── exibicao/
-│   └── index.html <- Rode para visualizar a página
+│   └── index.html <- Visualizar a página
 ├── P1.py
 ├── P2.py
 ├── ...
@@ -60,10 +60,10 @@ Funções desenvolvidas em PYTHON para INTERVALOS DE CONFIANÇA, TESTE DE HIPÓT
 - **scipy**
 
 ```bash
-pip install scipy matplotlib
+pip install scipy
 ```
 
-Depois é só criar um arquivo dentro de `Trabalho_II/` e importar:
+Depois é só criar um arquivo dentro de `Trabalho_II/` e importar a função desejada, por exemplo:
 
 ```python
 from intervalos_confianca import IC_geral
@@ -73,17 +73,17 @@ IC_geral(amostra=81, confianca=0.95, media_amostral=346, variancia_populacional=
 
 ## Convenções gerais
 
-Vale pra todas as funções, então explico uma vez só aqui.
+Algumas convenções gerais, praticamente todas funções estão padronizadas.
 
-| Termo                         | Como usar                                                           |
-| ----------------------------- | ------------------------------------------------------------------- |
-| `confianca`                 | Nível de confiança **entre 0 e 1**. Ex.: 95% → `0.95`    |
-| `alfa`                      | Nível de significância **entre 0 e 1**. Ex.: 5% → `0.05` |
-| `orientacao`                | `"bilateral"`, `"direita"` ou `"esquerda"`                   |
-| `variancia_...`             | É a **variância**                                          |
-| `desvio_...` / `sigma...` | É o **desvio padrão** (σ ou s)                             |
+| Termo                         | Como usar                                                          |
+| ----------------------------- | ------------------------------------------------------------------ |
+| `confianca`                 | Nível de confiança **entre 0 e 1**. EX: 95% → `0.95`    |
+| `alfa`                      | Nível de significância **entre 0 e 1**. EX: 5% → `0.05` |
+| `orientacao`                | `"bilateral"`, `"direita"` ou `"esquerda"`                  |
+| `variancia_...`             | É a **variância**                                         |
+| `desvio_...` / `sigma...` | É o **desvio padrão** (σ ou s)                            |
 
-**Retornos:**
+Retornos:
 
 - **ICs**: `distribuicao`, `estimativa`, `margem`, `limite_inferior`, `limite_superior`.
 - **HIPÓTESES**: `h0`, `h1`, `estatistica`, `critico`, `rejeitar`.
@@ -92,17 +92,23 @@ Vale pra todas as funções, então explico uma vez só aqui.
 
 ## Tarefa A – Intervalos de confiança
 
+Estrutura da tarefa A, em caso de dúvidas, as DOCSTRINGS possúem informações adicionais.
+
 <img alt="Mapa dos arquivos da Tarefa A" src="Imagens/mapa_a.png" width="460">
 
 ---
 
 ## Tarefa B – Testes de hipóteses
 
+Estrutura da tarefa B, em caso de dúvidas, as DOCSTRINGS possúem informações adicionais.
+
 <img src="Imagens/mapa_b.png" alt="Mapa dos arquivos da Tarefa B" width="560">
 
 ---
 
 ## Tarefa C – Erro e tamanho de amostra
+
+Estrutura da tarefa C, em caso de dúvidas, as DOCSTRINGS possúem informações adicionais.
 
 <img src="Imagens/mapa_c.png" alt="Mapa dos arquivos da Tarefa C" width="460">
 
@@ -111,8 +117,8 @@ Vale pra todas as funções, então explico uma vez só aqui.
 * Não possuí menu, você importa e chama as funções manualmente.
 * Elas exibem os resultados atráves de um print, porém também retornam um DICT.
 * Todas funções possuem um **DOCSTRING** próprio, explicandos os parâmetros e informações adicionais.
-
-- Seleção automática de distribuição: nos ICs de média, n > 30 usa Z e n < 30 usa T.
+* Seleção automática de distribuição: nos ICs de média, n > 30 usa Z e n <= 30 usa T.
+* Claude utilizado para tirar dúvidas, especialmente sobre o funcionamento das bibliotecas, geração do README base e dúvidas sobre a tarefa C.
 
 ---
 
@@ -123,7 +129,7 @@ Vale pra todas as funções, então explico uma vez só aqui.
 
 # Autor
 
-Pedro Augusto Posso, estudante de Ciência da Computação na UFFS.
+Pedro Augusto Posso, estudante de Ciência da Computação.
 
 - GitHub: [pedro-augusto-ps](https://github.com/pedro-augusto-ps)
 - LinkedIn: [Pedro Augusto Posso](https://www.linkedin.com/in/pedro-augusto-posso-82a838349/)
